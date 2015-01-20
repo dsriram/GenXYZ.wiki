@@ -1,1 +1,1 @@
-Will be updated real soon.. Please wait
+1. [Software design patterns [pdf] ] (http://www.objectmentor.com/resources/articles/Principles_and_Patterns.pdf)
