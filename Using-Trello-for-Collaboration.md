@@ -1,6 +1,8 @@
-Trello is a web application that offers the users with task boards or Kanban style. It has the tasks/ideas organised into _cards_. Each card is placed inside a list, which categorises the cards based on their current stage of development.
+# Introduction
+Trello is a web application that offers the users with task boards or Kanban style. It has the tasks/ideas organised into _cards_. Each card is placed inside a list, which categorises the cards based on their current stage of development. Trello is available for use through a web browser, as an Windows app and as an Android app. An existing Google/Gmail account can be used for logging into Trello, without the need for sigining up and registering email id and password separately. When logging into Trello over http://trello.com or through the Trello app, make sure that you select the option _Login with Google_, to save time.
 
-There are 5 stages of development, in the context of this project, GenXYZ. They are:
+# Development Pipeline
+There are 6 stages of development, in the context of this project, GenXYZ. They are:
 
 1. Inbox
 2. Open
