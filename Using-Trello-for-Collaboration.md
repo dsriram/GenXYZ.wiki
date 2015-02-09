@@ -24,3 +24,5 @@ There are 6 stages of development, in the context of this project, GenXYZ. They 
 + An item in the list **To be fixed** denotes that a completed item/task has a bug and/or is not completing the specification defined. So it needs to be fixed and hence must be opened again.
 
 As said before, each item/task is represented by a _card_ in the list. These cards are color coded to denote the type of the task. For example, if a particular topic is to be learnt, it is a task. A card is created for that task and shown in _Green_ color to denote that the task is a _Learning_ task. In case of code work, the card is shown in _Orange_ color.
+
+The Trello board for this project, GenXYZ, can be found [here](https://trello.com/b/wyjIkyMV/genxyz)
